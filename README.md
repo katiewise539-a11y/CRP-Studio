@@ -1,3 +1,6 @@
+App Icon
+<img width="256" height="256" alt="preview111(1) - Copy" src="https://github.com/user-attachments/assets/e2e46798-0f95-481b-a0f4-67c2a6b9d7ae" />
+
 <img width="1919" height="1026" alt="Screenshot 2026-12-30 034028" src="https://github.com/user-attachments/assets/374ae646-2e9b-4b4e-8e95-2b63a65a308f" />
 
 <img width="640" height="408" alt="the-universe-tim-and-eric-mind-blown" src="https://github.com/user-attachments/assets/d70b92b9-3745-4e1b-bcbe-82e9bf819cd5" />
