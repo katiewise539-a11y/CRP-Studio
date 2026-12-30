@@ -1,3 +1,5 @@
+CRP Studio lets you open and rip Cities: Skylines .crp files without launching the game. Exports 3D models (.glb, .fbx, .obj, .glTF) for Blender, extracts textures (.png), pulls raw data, or batch-rips entire assets. Works with any local or Steam Workshop asset (buildings, props, vehicles). Standalone app; no external dependencies required.
+
 App Icon
 <img width="256" height="256" alt="preview111(1) - Copy" src="https://github.com/user-attachments/assets/e2e46798-0f95-481b-a0f4-67c2a6b9d7ae" />
 
