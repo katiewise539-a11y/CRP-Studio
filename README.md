@@ -1,3 +1,5 @@
+<img width="640" height="408" alt="the-universe-tim-and-eric-mind-blown" src="https://github.com/user-attachments/assets/d70b92b9-3745-4e1b-bcbe-82e9bf819cd5" />
+
 <img width="1902" height="999" alt="Proof Screenshot" src="https://github.com/user-attachments/assets/f790b9fd-c0fc-4d62-9d98-c3b354b7123e" />
 
 so this is what the software looks like
