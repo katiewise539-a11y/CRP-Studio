@@ -1,3 +1,116 @@
+Information From Nexusmods Since Deleted Due Too Hatred Of My Skills >:| angry face
+
+About this mod
+money_off
+This mod is currently not opted in to our mod rewards program. Opt-in
+CRP Studio lets you open and rip Cities: Skylines .crp files without launching the game. Exports 3D models (.glb, .fbx, .obj, .glTF) for Blender, extracts textures (.png), pulls raw data, or batch-rips entire assets. Works with any local or Steam Workshop asset (buildings, props, vehicles). Standalone app; no external dependencies required.
+
+Share
+Report Abuse
+Permissions and credits
+AI disclosure
+Mirrors
+CRP Studio lets you open and rip Cities: Skylines .crp files without launching the game. Exports 3D models (.glb, .fbx, .obj, .glTF) for Blender, extracts textures (.png), pulls raw data, or batch-rips entire assets. Works with any local or Steam Workshop asset (buildings, props, vehicles). Standalone app; no external dependencies required.
+
+Hiya Oh My Fuckin GOD It Actually Fuckin WORKS i generated this app with Claude AI for cities skylines and it fuckin works on my system ----------------------------------------------------- so my name is Miss Katherine Louise Wise She/Her/Her's Follow me @K4TH5TER @K4TH5TERLIVE [YouTube] https://www.youtube.com/@K4TH5TERLIVE [Subscribe] i
+
+Download via my Github Page
+https://github.com/katiewise539-a11y/CRP-Studio
+
+[Features]
+
+Open .crp [basically opens any CRP File]
+
+Export Options .FBX .OBJ .GLB .GLTF
+
+Texture Export Options .PNG
+
+The Software is Able Too Export RAW DATA
+
+Also There is an Option Too Just Dump Everything into your (C:) Downloads Folder 
+
+you can checkmark if you want LOD'S & Vertex Colours also
+
+you can view textured solid or wireframe modes
+
+there is an option too bulk exporting meaning let me explain
+
+
+
+?? How this entirely works ?? 
+Simple
+
+Simply Paste Your 25571O Folder Address
+
+g:\steamlibrary\steamapps\workshop\content\255710
+c:\programfilesx86\steamapps\workshop\content\255710
+
+and hit scan then it will load all your workshop assets ready too view in Bulk
+you can also search for specific models : )
+
+
+
+
+ 
+Description
+Hiya Oh My Fuckin GOD
+
+It Actually Fuckin WORKS
+
+i generated this app with Claude AI
+
+for cities skylines and it fuckin works on my system
+
+-----------------------------------------------------
+
+so my name is Miss Katherine Louise Wise She/Her/Her's Follow me @K4TH5TER
+@K4TH5TERLIVE [YouTube]
+
+https://www.youtube.com/@K4TH5TERLIVE
+
+[Subscribe] it's free yah know :) XD
+
+so i hope you enjoy my file / software that i have created for Cities Skylines 2O15
+no more opening duh game anymore yay :D !!!! so with this software simply click open .crp
+
+and select your .crp file and the rest is upto you :)
+
+you can export .glb .fbx .obj .glTF for applications such as blender
+
+export textures in .png formats only ?
+
+Raw Data
+
+or Just RIP everything yes you heard me !! EVERYTHING !!
+rip duh entire model if yah like
+
+i built this using AI cause i was simply bored as fuck not gonna lie
+
+but i am amazed that it fuckin worked YESSSSSSSSSSSSSSS i'm gonna be so famous !!!!
+!! by the cities skylines community for building this !!
+
+the community long deserves an app that actually fuckin works for modders and asset creators
+alike happy Xmas :) Christmas LOVE YOU !! XOXO UWU happy new year's
+
+[PN] Please Note That This Works Also With Any Steam Workshop Subscribed | Downloaded Asset Mod & Building anything on the workshop any prop anything is now rippable
+thank me later
+
+i am ah true LGBTQ+ Goddess love me please : )
+
+Installation instructions
+Install Anywhere on Yah System
+
+Main features
+Everything is mentioned in Description
+
+Requirements
+None
+
+Shout outs
+Claude Anthropic AI
+
+------------------------------
+
 CRP Studio lets you open and rip Cities: Skylines .crp files without launching the game. Exports 3D models (.glb, .fbx, .obj, .glTF) for Blender, extracts textures (.png), pulls raw data, or batch-rips entire assets. Works with any local or Steam Workshop asset (buildings, props, vehicles). Standalone app; no external dependencies required.
 
 App Icon
