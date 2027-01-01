@@ -1,8 +1,7 @@
 Information From Nexusmods Since Deleted Due Too Hatred Of My Skills >:| angry face
 
 About this mod
-money_off
-This mod is currently not opted in to our mod rewards program. Opt-in
+
 CRP Studio lets you open and rip Cities: Skylines .crp files without launching the game. Exports 3D models (.glb, .fbx, .obj, .glTF) for Blender, extracts textures (.png), pulls raw data, or batch-rips entire assets. Works with any local or Steam Workshop asset (buildings, props, vehicles). Standalone app; no external dependencies required.
 
 Share
